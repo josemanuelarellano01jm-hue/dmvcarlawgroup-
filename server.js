@@ -516,9 +516,29 @@ documento: 'Pending'
   "telefono": "",
   "status": "Pendiente",
   "restricciones": "NONE"
-}
+},
         
-        
+
+
+        {
+  "id_cliente": "5460219",
+  "nombre": "SEGUNDO RICARDO CARRERA CRUZ",
+  "direccion": "204 HICKORY ST, KEARNY, NJ 07032-3004",
+  "estado": "NEW JERSEY",
+  "tipo_licencia": "REGULAR",
+  "correo": "carrerraricardo107@gmail.com",
+  "foto_url": "fotos/milton.png",
+  "foto_doc_url": "fotos/miltoncerda.doc.png.jpg",
+  "fecha_nacimiento": "1956-06-27",
+  "sexo": "M",
+  "estatura": "5'06\"",
+  "peso": "165 lb",
+  "color_ojos": "BROWN",
+  "color_cabello": "BLACK",
+  "telefono": "",
+  "status": "Pendiente",
+  "restricciones": "NONE"
+},
 
 
 

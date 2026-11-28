@@ -521,7 +521,7 @@ documento: 'Pending'
 
 
         {
-  "id_cliente": "5460219",
+  "id_cliente": "C066469679",
   "nombre": "SEGUNDO RICARDO CARRERA CRUZ",
   "direccion": "204 HICKORY ST, KEARNY, NJ 07032-3004",
   "estado": "NEW JERSEY",

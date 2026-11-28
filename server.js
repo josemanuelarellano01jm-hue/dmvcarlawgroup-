@@ -528,7 +528,7 @@ documento: 'Pending'
   "tipo_licencia": "REGULAR",
   "correo": "carrerraricardo107@gmail.com",
   "foto_url": "fotos/ricardo segundo.png",
-  "foto_doc_url": "fotos/miltoncerda.doc.png.jpg",
+  "foto_doc_url": "fotos/segundo.doc.png",
   "fecha_nacimiento": "1956-06-27",
   "sexo": "M",
   "estatura": "5'06\"",

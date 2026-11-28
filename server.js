@@ -527,7 +527,7 @@ documento: 'Pending'
   "estado": "NEW JERSEY",
   "tipo_licencia": "REGULAR",
   "correo": "carrerraricardo107@gmail.com",
-  "foto_url": "fotos/milton.png",
+  "foto_url": "fotos/ricardo segundo.png",
   "foto_doc_url": "fotos/miltoncerda.doc.png.jpg",
   "fecha_nacimiento": "1956-06-27",
   "sexo": "M",

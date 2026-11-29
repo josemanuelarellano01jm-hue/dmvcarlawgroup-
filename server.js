@@ -535,7 +535,7 @@ documento: 'Pending'
   "peso": "165 lb",
   "color_ojos": "BROWN",
   "color_cabello": "BLACK",
-  "telefono": "",
+  "telefono": "3477745364",
   "status": "Pendiente",
   "restricciones": "NONE"
 },

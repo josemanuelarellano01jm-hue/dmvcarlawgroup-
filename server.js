@@ -542,6 +542,29 @@ documento: 'Pending'
 
 
 
+{
+  "id_cliente": "1123",
+  "nombre": "JEANPABLO RAÚL GALVÁN PONCE",
+  "direccion": "3535 S FEULNER DR, WEST VALLEY CITY, UT 84128",
+  "estado": "UTAH",
+  "tipo_licencia": "REGULAR",
+  "correo": "Jeangalvanponce@gmail.com",
+  "foto_url": "fotos/ricardo segundo.png",
+  "foto_doc_url": "fotos/segundo.doc.png",
+  "fecha_nacimiento": "1991-01-05",
+  "sexo": "M",
+  "estatura": "6'09\"",
+  "peso": "200 lb",
+  "color_ojos": "DARK BROWN",
+  "color_cabello": "BLACK",
+  "telefono": "3477745364",
+  "status": "Pendiente",
+  "restricciones": "NONE"
+},
+        
+
+
+
     ];
 
     const stmt = db.prepare(`

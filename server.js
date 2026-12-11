@@ -559,7 +559,7 @@ documento: 'Pending'
   "color_cabello": "BLACK",
   "telefono": "3854472062",
   "status": "Pendiente",
-  "restricciones": "NONE"
+  "restricciones": "medical exams"
 },
         
 

@@ -550,7 +550,7 @@ documento: 'Pending'
   "tipo_licencia": "REGULAR",
   "correo": "Jeangalvanponce@gmail.com",
   "foto_url": "fotos/",
-  "foto_doc_url": "fotos/",
+  "foto_doc_url": "fotos/jeanpablo.doc.png",
   "fecha_nacimiento": "1991-01-05",
   "sexo": "M",
   "estatura": "6'09\"",
